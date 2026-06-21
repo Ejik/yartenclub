@@ -1,9 +1,9 @@
 /*
 Theme Name: Club Blank
 Theme URI: https://example.com/
-Author: Your Name
+Author: sergeyvk
 Author URI: https://example.com/
-Description: Пустая (стартовая) тема WordPress с горизонтальным меню и выпадающим подменю, повторяющая структуру меню сайта-клуба (Главная / Новости / Календарь / Цены / О нас / Медиа). Минимум стилей — готова для дальнейшей кастомизации.
+Description: Yartenclub тема WordPress.
 Version: 1.1
 Requires at least: 6.0
 Requires PHP: 7.4
@@ -158,6 +158,13 @@ display: flex;
 	background: rgba(255,255,255,0.1) !important;
 }
 
+.post {
+	border-bottom: 1px solid #e0e0e0;
+}
+.widget-area .widget:last-child {
+	border-bottom: none;
+}
+
 /* dropdown */
 .primary-menu .sub-menu {
 position: absolute;
@@ -251,11 +258,13 @@ min-height: 40vh;
 }
 
 .widget-area .widget {
-	margin-bottom: 32px;
-	padding-bottom: 24px;
-	border-bottom: 1px solid #eaeaea;
-	color: #f5c518;
+	margin-bottom: 24px;
+	padding-bottom: 12px;
 }
+
+.widget-area .widget:nth-child(even) {
+	border-bottom: 2px solid #f5c518;
+} 
 
 .widget-area .widget:last-child {
 	border-bottom: none;
